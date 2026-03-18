@@ -1,35 +1,21 @@
-
----
-
-# 🌫️ 3. Noxious Gas Alerting System
-
-```markdown
 # Noxious Gas Alerting System 🌫️
 
-An IoT-based system for real-time detection of harmful gases like Carbon Monoxide (CO) and LPG to enhance safety in hazardous environments.
+An IoT-based system for detecting harmful gases like LPG and CO using MQ sensors.
 
 ## 🔥 Features
 - Real-time gas detection
-- Automatic alert system
-- Sensor calibration for improved accuracy
+- LED and buzzer alert system
+- Easy to set up and use
 
 ## 🛠️ Tech Stack
 - Arduino
-- MQ Sensors
-- Embedded C / IoT
+- MQ Gas Sensor
+- Embedded C
 
-## 📈 Impact
-- Reduced response time by **40%**
-- Improved detection precision
+## 🚀 How to Use
+1. Connect MQ sensor to Arduino (A0)
+2. Upload the code
+3. Monitor values via Serial Monitor
 
-## 🚀 How It Works
-- Sensors detect gas levels
-- Data is processed by Arduino
-- Alerts are triggered when threshold exceeds
-
-## 📌 Future Improvements
-- Mobile app integration
-- Cloud-based monitoring dashboard
-
-## 👨‍💻 Author
+## 📌 Author
 Vinay Malavath
